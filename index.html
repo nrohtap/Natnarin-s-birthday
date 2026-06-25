@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <title>HBD for you</title>
+        <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+
+        <div class="container">
+
+            <div class="song" id="popup">
+                <div class="popup">
+                    <div id="player"></div>
+                    <div class="cd">
+                        <img src="image/bf1.jpg">
+                    </div>
+                    <h2>🎵 ขอบคุณที่เกิดมาให้รัก</h2>
+                    <button class="closebtn1" onclick="toggleMusic()" id="play">play</button>
+                </div>
+            </div>
+
+            <div class="password">
+                <h1 class="titlepass">วันนี้วันอะไรเอ่ยยยย......</h1>
+                <div class="input">
+                    <div class="number"></div>
+                    <div class="number"></div>
+                    <div class="number"></div>
+                    <div class="number"></div>
+                    <div class="number"></div>
+                    <div class="number"></div>
+                </div>
+                <div class="numpad">
+                    <div class="row">
+                        <button class="pad" onclick="num(1)">1</button>
+                        <button class="pad" onclick="num(2)">2</button>
+                        <button class="pad" onclick="num(3)">3</button>
+                    </div>
+                    <div class="row">
+                        <button class="pad" onclick="num(4)">4</button>
+                        <button class="pad" onclick="num(5)">5</button>
+                        <button class="pad" onclick="num(6)">6</button>
+                    </div>
+                    <div class="row">
+                        <button class="pad" onclick="num(7)">7</button>
+                        <button class="pad" onclick="num(8)">8</button>
+                        <button class="pad" onclick="num(9)">9</button>
+                    </div>
+                    <div class="row">
+                        <button class="pad" onclick="clearPass()">x</button>
+                        <button class="pad" onclick="num(0)">0</button>
+                        <button class="pad">love</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="correctpass" id="birthday">
+                <img src="image/ml3.png">
+                <h1>วันเกิดอ้วนหรอเนี่ยย ว้าววว</h1>
+            </div>
+
+            <div class="page" id="message">
+                <div class="foryou">
+                    <h1>HELLO BABE</h1>
+                    <img src="image/bf8.jpg">
+                    <h2>Don't forget to be happy?</h2>
+                    <button class="close-btn1" onclick="closePage()">OKAY</button>
+                </div>
+            </div>
+
+            <div class="frame1" id="frame1">
+                <div class="mainwall">
+                    <h1>@natnarin___</h1>
+                    <div class="imgbox">
+                        <img src="image/bf14.jpg">
+                        <div class="thistime">
+                            <div class="date"></div>
+                            <div class="time"></div>
+                        </div>
+                        <div class="cake">
+                            <h2>อ่านการ์ดมั้ยยย</h2>
+                            <div class="choice">
+                                <button class="blow" onclick="Blowcake()">OKAY</button>
+                                <button class="no" onclick="Notblow()">NO</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="frame2" id="frame2">
+                <div class="mainwall1">
+                    <h1>@natnarin___</h1>
+                    <div class="imgbox">
+                        <img src="image/bf14.jpg">
+                        <div class="thistime">
+                            <div class="date"></div>
+                            <div class="time"></div>
+                        </div>
+                        <div class="cake">
+                            <h2>ไม่อ่านได้ไงงงงง<br>ต้องอ่านสิิิ</h2>
+                            <div class="choice">
+                                <button class="blow" onclick="Blowcake()">OKAY</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="frame3" id="frame3">
+                <video class="loop" autoplay muted loop playsinline>
+                    <source src="image/video3.mp4" type="video/mp4">
+                </video>
+                <div class="celebrate">
+                    <h1>27 June 2026</h1>
+                    <p>สวัสดีค้าบอ้วนนนน สุขสันต์วันเกิดปีที่ 22 น้าา <br>ปีนี้พี่เก้ตมีน้องกอย่าอยู่ฉลองวันเกิดด้วยเป็นปีแรกล่ะ 
+                    <br>ขอให้มีน้องกอย่าอยู่ฉลองวันเกิดกับพี่เก้ตทุกปีหลังจากนี้ไปเลยนะค้าบ <br>หนูตั้งใจทำของขวัญชิ้นนี้ให้อ้วนมากๆเลยน้าา
+                    ครั้งแรกเลยที่ทำอะไรแบบนี้มันเลยอาจจะไม่ค่อยเรียบร้อยหน่อย แต่อยากให้อ้วนชอบมันนะค้าบบ 
+                    <br>ดีใจที่มีพี่เก้ตเกิดมาบนโลกใบนี้น้า ขอบคุณมากๆที่อ้วนก้าวเข้ามาในชีวิตหนู
+                    ขอบคุณตัวเองด้วยที่ไม่ปิดโอกาส เราเลยได้รู้จักกัน ขอบคุณที่มาชอบหนูน้าา <br>หนูจะตั้งใจรักอ้วนให้มากๆ 
+                    ให้เหมาะสมกับความรักที่อ้วนให้หนูมา <br>อยู่ฉลองวันเกิดด้วยกันไปนานๆนะอ้วน</p>
+                    <h6>แฮปปี้เบิร์ดเดย์นะค้าบ หนูรักอ้วนนะ</h6>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
